@@ -1,0 +1,18 @@
+MINHAS FINANÇAS — como publicar e instalar no Android
+
+1) Crie uma conta gratuita em https://github.com
+2) Clique em "+" > "New repository". Nome: financas. Marque "Public". Create repository.
+3) Na página do repositório, clique em "uploading an existing file".
+   Arraste TODOS os arquivos desta pasta (index.html, sw.js, manifest.webmanifest e os 3 ícones .png).
+   Clique em "Commit changes".
+4) Vá em Settings > Pages. Em "Branch" escolha "main" e "/ (root)". Save.
+   Em 1 ou 2 minutos aparece o endereço: https://SEU-USUARIO.github.io/financas/
+5) No celular, abra esse endereço no Chrome > menu ⋮ > "Instalar app".
+   O app aparece na gaveta de aplicativos e funciona sem internet.
+
+Para trazer o que você já lançou na versão do Claude:
+- Na versão do Claude: Resumo > "Copiar planilha (CSV)".
+- No app instalado: Resumo > "Restaurar / importar" > cole > Importar.
+
+Para atualizar o app no futuro: substitua o index.html no GitHub. Os dados no celular são mantidos.
+Faça "Salvar backup" de vez em quando: se o app for desinstalado, os dados vão junto.
